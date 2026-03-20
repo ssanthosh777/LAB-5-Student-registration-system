@@ -1,6 +1,6 @@
 # LAB-5-Student-registration-system
-## NAME   :karthick v
-## REG NO :212223040086
+## NAME: SANTHOSH S
+## REG NO: 212224100052
 
 ### AIM:
 To develop a project Student Registration System using Rational Rose Software and to
